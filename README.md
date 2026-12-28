@@ -78,6 +78,8 @@ Raw metabarcoding sequences have been submitted to NCBI SRA (BioProject PRJNA139
 ## Citation
 Please cite the associated manuscript when using these data.
 
+Nichols, P. K., and P. B. Marko. 2026. “ Spatial Complexity and Rare-Taxon Turnover Structures Benthic Coral Reef eDNA Communities.” Molecular Ecology 35, no. 14: e70479. https://doi.org/10.1111/mec.70479.
+
 ## License
 This repository is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0).  
 See the LICENSE file for details.
